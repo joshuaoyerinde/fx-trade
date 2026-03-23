@@ -21,8 +21,8 @@ async function bootstrap() {
     swagger_1.SwaggerModule.setup('api/docs', app, document);
     const port = process.env.PORT || 3000;
     await app.listen(port);
-    console.log(`🚀 FX Trading App running on: http://localhost:${port}`);
-    console.log(`📖 Swagger docs: http://localhost:${port}/api/docs`);
+    console.log(`FX Trading App running on: http://localhost:${port}`);
+    console.log(`Swagger docs: http://localhost:${port}/api/docs`);
 }
 bootstrap();
 //# sourceMappingURL=main.js.map

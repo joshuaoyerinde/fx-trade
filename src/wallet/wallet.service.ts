@@ -19,7 +19,7 @@ export class WalletService {
     private readonly fxService: FxService,
     private readonly txService: TransactionsService,
     private readonly dataSource: DataSource,
-  ) {}
+  ) { }
 
   /** Called on user registration — creates a zero NGN wallet */
   async initializeWallet(userId: string): Promise<void> {

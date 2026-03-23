@@ -14,7 +14,7 @@ export class FxService {
   constructor(
     private readonly config: ConfigService,
     @Inject(CACHE_MANAGER) private readonly cache: Cache,
-  ) {}
+  ) { }
 
   async getRate(from: string, to: string): Promise<number> {
     const cacheKey = `fx_rate:${from}:${to}`;
@@ -54,8 +54,7 @@ export class FxService {
   }
 
   /**
-   * Fallback rates in case the FX API is unavailable.
-   * These are approximate and should NOT be used in production without a real API key.
+   * I put fallback rates in case the FX API is unavailable/ is not working.
    */
   private getFallbackRate(from: string, to: string): number {
     const fallbackRatesInUSD: Record<string, number> = {
